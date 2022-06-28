@@ -1,4 +1,4 @@
 ### HELP
-* [Introduce](http://choizee.com/git-remind/intro)
-* [User guide](http://choizee.com/git-remind/userguide)
-* [Develop guide](http://choizee.com/git-remind/developguide)
+* [Guide](https://guides.github.com)
+* [User Guide](https://user.guides.github.com)
+* [Develop Guide](https://develop.guides.github.com)
